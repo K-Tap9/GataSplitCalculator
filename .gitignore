@@ -1,0 +1,11 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# PyCharm workspace files
+.idea/
+
+# Python cache & build files
+__pycache__/
+*.py[cod]
