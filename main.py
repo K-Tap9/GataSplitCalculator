@@ -82,7 +82,7 @@ def minTransactions(balance):
         c_amount -= transfer
         d_amount += transfer
 
-        result.append({'from ': d_name , 'to ' : c_name , 'amount' : transfer })
+        result.append({'from': d_name , 'to' : c_name , 'amount' : transfer })
         creditors[0] = (c_name , c_amount)
         debtors[0] = (d_name , d_amount)
 
